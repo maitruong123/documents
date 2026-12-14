@@ -1,0 +1,124 @@
+# BÁO CÁO ĐÀO TẠO THÁNG 12/2026
+
+**Chủ đề: Xử lý vấn đề – Điều phối**
+**Khung đào tạo: Năng lực giải quyết vấn đề tại hiện trường**
+
+## 1. Nội dung hiểu được và các điểm đáng chú ý từ video
+
+**Video: How to Disagree Productively and Find Common Ground – Julia Dhar (TED Talk)**
+
+Qua video, tôi nhận thấy bất đồng trong công việc là điều khó tránh khỏi, đặc biệt khi các bên có quan điểm, kinh nghiệm hoặc cách nhìn nhận vấn đề khác nhau. Tuy nhiên, bất đồng không nhất thiết dẫn đến tranh luận tiêu cực. Nếu biết cách trao đổi, chúng ta có thể tận dụng những ý kiến khác nhau để hiểu vấn đề rõ hơn và tìm ra giải pháp phù hợp.
+
+Diễn giả Julia Dhar chia sẻ những cách giúp mọi người bất đồng một cách có tính xây dựng:
+
+1. **Tìm điểm chung trước khi tập trung vào khác biệt:** Bắt đầu từ những mục tiêu hoặc quan điểm mà các bên cùng đồng ý. Đây là cơ sở để tiếp tục trao đổi về những nội dung còn bất đồng.
+2. **Tập trung vào ý tưởng, không công kích cá nhân:** Đánh giá một đề xuất dựa trên nội dung, lập luận và căn cứ của nó, thay vì dựa vào người đưa ra đề xuất hoặc vị trí của họ.
+3. **Lắng nghe và trao đổi trực tiếp:** Thay vì chỉ bảo vệ quan điểm của mình, cần thực sự xem xét lập luận từ phía đối phương. Việc trao đổi trực tiếp giúp các bên hiểu rõ hơn ý định và góc nhìn của nhau.
+4. **Sẵn sàng xem xét lại quan điểm:** Không nên mặc định rằng ý kiến ban đầu của mình luôn đúng. Cần cởi mở với những thông tin và lập luận mới, đồng thời xác định điều gì có thể khiến mình thay đổi quyết định.
+5. **Tranh luận có mục đích:** Mục tiêu của việc trao đổi không phải là chứng minh ai đúng hoặc ai sai, mà là cùng làm rõ vấn đề và tìm ra phương án tốt hơn.
+
+Điểm tôi thấy quan trọng nhất là cần tách biệt ý kiến cá nhân với nội dung đang được thảo luận. Khi có quan điểm khác nhau, thay vì phản bác ngay lập tức, nên tìm hiểu cơ sở của từng ý kiến, xác định mục tiêu chung và cùng xem xét các phương án.
+
+Trong công việc, cách tiếp cận này đặc biệt hữu ích khi có sự khác biệt giữa phía Nhật và nhân viên hiện trường về yêu cầu, cách triển khai hoặc phương án xử lý. Nếu các bên chỉ tập trung bảo vệ quan điểm của mình, vấn đề có thể kéo dài và ảnh hưởng đến tiến độ. Ngược lại, nếu cùng tập trung vào mục tiêu và căn cứ thực tế, việc điều phối sẽ hiệu quả hơn.
+
+## 2. Bài học rút ra từ case study
+
+### 2.1. Vấn đề và nguyên nhân phát sinh
+
+**Nội dung case study:**
+
+Phía Nhật có thay đổi yêu cầu đột xuất, nhưng do không truyền đạt đầy đủ nội dung đến các thành viên hiện trường nên dẫn đến sai lệch trong cách hiểu và cách xử lý công việc. Bên cạnh đó, nhân sự làm việc tại hiện trường cũng phản ánh chưa hài lòng vì các thay đổi diễn ra liên tục, gây khó khăn trong quá trình triển khai.
+
+Qua tình huống này, tôi nhận thấy vấn đề không chỉ nằm ở việc thay đổi yêu cầu, mà còn nằm ở cách thông tin được truyền đạt, xác nhận và điều phối giữa các bên.
+
+Một số nguyên nhân có thể dẫn đến tình trạng trên:
+
+- Nội dung thay đổi chưa được làm rõ đầy đủ về phạm vi, mục đích và ảnh hưởng đến công việc hiện tại.
+- Thông tin được truyền đạt chưa đến đúng người hoặc chưa được phổ biến kịp thời cho tất cả thành viên liên quan.
+- Các bên chưa xác nhận lại xem mọi người đã hiểu thống nhất về yêu cầu mới hay chưa.
+- Chưa đánh giá đầy đủ ảnh hưởng của thay đổi đến tiến độ, công việc đang thực hiện và các chức năng liên quan.
+- Việc thay đổi diễn ra nhiều lần nhưng chưa có cách thức quản lý và thông báo rõ ràng, khiến thành viên hiện trường gặp khó khăn trong việc điều chỉnh kế hoạch.
+
+### 2.2. Với vai trò Tổ trưởng, cần xác nhận điều gì trước tiên?
+
+Theo tôi, khi tiếp nhận thông tin về một thay đổi hoặc vấn đề phát sinh, việc đầu tiên không nên là yêu cầu thành viên triển khai ngay mà cần xác nhận lại tình hình để tránh xử lý dựa trên thông tin chưa đầy đủ.
+
+Các nội dung cần xác nhận gồm:
+
+1. **Yêu cầu thay đổi:** Nội dung nào đã thay đổi, lý do thay đổi và kết quả phía Nhật mong muốn là gì?
+2. **Phạm vi ảnh hưởng:** Những chức năng, công việc hoặc thành viên nào bị ảnh hưởng bởi thay đổi này?
+3. **Tình trạng hiện tại:** Thành viên hiện trường đã triển khai đến đâu? Có công việc nào đã thực hiện theo yêu cầu cũ và cần điều chỉnh lại không?
+4. **Mức độ ưu tiên và thời hạn:** Thay đổi có bắt buộc thực hiện ngay không? Có ảnh hưởng đến kế hoạch hoặc deadline hiện tại không?
+5. **Mức độ thống nhất thông tin:** Các bên liên quan đã nhận được và hiểu đúng nội dung thay đổi chưa? Còn điểm nào chưa rõ hoặc có cách hiểu khác nhau không?
+
+Sau khi xác nhận các nội dung trên, Tổ trưởng mới có đủ cơ sở để đánh giá ảnh hưởng và trao đổi phương án xử lý với các bên.
+
+### 2.3. Cách thức điều phối và giải thích giữa phía Nhật và nhân viên hiện trường
+
+Tôi cho rằng vai trò của Tổ trưởng không chỉ là truyền đạt thông tin từ phía Nhật xuống hiện trường, mà còn phải giúp hai bên hiểu được tình hình và khó khăn của nhau.
+
+Một số cách thức có thể thực hiện:
+
+- **Làm rõ yêu cầu từ phía Nhật:** Khi nhận được thông tin thay đổi, cần xác nhận những điểm chưa rõ về nội dung, mục đích, phạm vi và thời hạn thực hiện trước khi truyền đạt cho thành viên.
+- **Đánh giá ảnh hưởng tại hiện trường:** Trao đổi với các thành viên để nắm được công việc đang thực hiện, phần nào cần sửa đổi và những khó khăn có thể phát sinh.
+- **Truyền đạt có hệ thống:** Tóm tắt nội dung thay đổi, điểm khác biệt so với yêu cầu trước, phạm vi ảnh hưởng và hướng xử lý để các thành viên dễ hiểu và thực hiện thống nhất.
+- **Phản hồi khó khăn từ hiện trường:** Nếu thay đổi ảnh hưởng đáng kể đến tiến độ hoặc phát sinh công việc ngoài dự kiến, cần tổng hợp thông tin và trao đổi lại với phía Nhật để cùng xem xét mức độ ưu tiên hoặc điều chỉnh kế hoạch.
+- **Xác nhận sau khi trao đổi:** Đảm bảo các bên đã thống nhất về nội dung, phương án xử lý, người phụ trách và thời hạn thực hiện.
+
+Trong quá trình này, cần tránh việc chỉ truyền đạt một chiều hoặc đưa ra nhận xét khi chưa hiểu đầy đủ tình hình. Nếu phía Nhật và nhân viên hiện trường có quan điểm khác nhau, nên tập trung vào mục tiêu chung, dữ liệu thực tế và ảnh hưởng của từng phương án thay vì tranh luận dựa trên cảm nhận cá nhân.
+
+### 2.4. Biện pháp cải thiện để phòng tránh các vấn đề tương tự
+
+Để hạn chế tình trạng thông tin không thống nhất khi có thay đổi yêu cầu, tôi cho rằng cần cải thiện cả cách tiếp nhận, truyền đạt và theo dõi thông tin.
+
+1. **Thống nhất đầu mối tiếp nhận và truyền đạt:** Xác định người chịu trách nhiệm tiếp nhận thay đổi từ phía Nhật, tổng hợp thông tin và phổ biến đến các thành viên liên quan.
+2. **Ghi nhận nội dung thay đổi:** Lưu lại yêu cầu ban đầu, nội dung thay đổi, lý do, thời điểm thay đổi và phạm vi ảnh hưởng để tránh nhầm lẫn giữa các phiên bản yêu cầu.
+3. **Xác nhận trước khi triển khai:** Với những nội dung chưa rõ, cần hỏi lại và xác nhận với phía Nhật trước khi yêu cầu thành viên thực hiện.
+4. **Đánh giá ảnh hưởng trước khi điều chỉnh kế hoạch:** Xem xét công việc đang thực hiện, khối lượng cần sửa đổi, rủi ro và ảnh hưởng đến deadline.
+5. **Theo dõi việc phổ biến thông tin:** Đảm bảo những thành viên chịu ảnh hưởng đã nhận được và hiểu đúng nội dung thay đổi.
+6. **Tổng hợp vấn đề và phản hồi định kỳ:** Nếu thay đổi liên tục gây khó khăn cho hiện trường, cần tổng hợp các trường hợp cụ thể để trao đổi với phía Nhật và tìm cách cải thiện quy trình phối hợp.
+
+## 3. Những điểm đã làm tốt và những điểm cần cải thiện trong công việc hiện tại liên quan đến việc chia sẻ và điều phối khi có vấn đề phát sinh
+
+### 3.1. Những điểm đã làm tốt
+
+Trong quá trình phối hợp công việc, tôi thường xuyên trao đổi với các thành viên về nội dung task, tiến độ và những vấn đề phát sinh trong quá trình thực hiện.
+
+Khi có vấn đề kỹ thuật hoặc yêu cầu chưa rõ ràng, tôi tiếp nhận thông tin, kiểm tra tình hình và trao đổi phương án xử lý với thành viên hoặc các bên liên quan.
+
+Ngoài ra, thông qua quá trình review và trao đổi công việc, tôi có thể nhận biết một số điểm chưa thống nhất trong cách hiểu yêu cầu hoặc cách triển khai, từ đó trao đổi lại để hạn chế ảnh hưởng đến kết quả công việc.
+
+Tôi cũng nhận thấy việc trao đổi dựa trên nội dung và căn cứ kỹ thuật sẽ giúp các bên dễ đi đến thống nhất hơn so với việc chỉ đưa ra ý kiến cá nhân.
+
+### 3.2. Những điểm cần cải thiện
+
+Tuy nhiên, tôi nhận thấy vẫn có một số điểm cần cải thiện trong quá trình chia sẻ và điều phối:
+
+1. **Chủ động xác nhận thông tin hơn:** Đôi khi việc trao đổi tập trung vào vấn đề đang được báo cáo mà chưa làm rõ đầy đủ bối cảnh, phạm vi ảnh hưởng và các bên liên quan.
+2. **Đánh giá ảnh hưởng trước khi đưa ra hướng xử lý:** Cần xem xét kỹ những công việc đang thực hiện, các chức năng liên quan và ảnh hưởng đến tiến độ trước khi quyết định phương án.
+3. **Truyền đạt thông tin rõ ràng và có hệ thống:** Khi có thay đổi hoặc quyết định mới, cần tóm tắt các điểm thay đổi, nội dung cần thực hiện và người phụ trách để tránh mỗi thành viên hiểu theo một cách khác nhau.
+4. **Cân bằng giữa các góc nhìn:** Khi có ý kiến khác nhau, cần tìm hiểu căn cứ và khó khăn của từng bên, tránh chỉ dựa trên góc nhìn của người đưa ra yêu cầu hoặc người trực tiếp thực hiện.
+5. **Theo dõi sau khi thống nhất:** Sau khi trao đổi phương án, cần kiểm tra lại tình trạng thực hiện và xác nhận kết quả để đảm bảo vấn đề thực sự được giải quyết.
+
+Từ đó, tôi nhận thấy điều phối không chỉ là chuyển tiếp thông tin hoặc đưa ra quyết định, mà còn là quá trình kết nối các bên, làm rõ vấn đề và đảm bảo mọi người cùng hiểu và thực hiện theo một hướng thống nhất.
+
+## 4. Những nội dung muốn áp dụng và thực hành trong công việc thời gian tới
+
+Trong thời gian tới, tôi dự định áp dụng những bài học từ video và case study vào quá trình phối hợp công việc như sau:
+
+1. **Tìm hiểu trước khi kết luận:** Khi có vấn đề phát sinh, thu thập thông tin từ các bên liên quan, làm rõ nguyên nhân và phạm vi ảnh hưởng trước khi đưa ra nhận xét hoặc phương án xử lý.
+2. **Tập trung vào vấn đề thay vì cá nhân:** Khi có sai sót hoặc ý kiến khác nhau, tập trung phân tích nội dung, dữ liệu và căn cứ thực tế, tránh quy trách nhiệm hoặc đánh giá cá nhân khi chưa hiểu rõ tình hình.
+3. **Tìm điểm chung khi có bất đồng:** Xác định mục tiêu mà các bên cùng hướng đến, sau đó trao đổi những điểm chưa thống nhất để tìm phương án phù hợp.
+4. **Cởi mở với ý kiến khác:** Không mặc định phương án ban đầu là đúng. Sẵn sàng xem xét và điều chỉnh quan điểm nếu có thông tin hoặc lập luận hợp lý hơn.
+5. **Truyền đạt thay đổi rõ ràng:** Khi tiếp nhận yêu cầu mới, xác nhận nội dung, phạm vi ảnh hưởng và mức độ ưu tiên trước khi phổ biến đến các thành viên.
+6. **Theo dõi kết quả điều phối:** Sau khi thống nhất phương án, xác nhận người phụ trách, thời hạn và kết quả cần đạt; đồng thời theo dõi để kịp thời xử lý nếu phát sinh vướng mắc mới.
+
+Tôi sẽ ưu tiên thực hành những nội dung này trong các buổi trao đổi task, review, xử lý thay đổi yêu cầu và phối hợp với phía Nhật. Mục tiêu là giúp thông tin được truyền đạt chính xác, các bên hiểu thống nhất và vấn đề được giải quyết dựa trên căn cứ rõ ràng.
+
+## 5. Kết luận
+
+Qua video và case study, tôi nhận thấy khả năng trao đổi và điều phối hiệu quả không chỉ phụ thuộc vào việc truyền đạt thông tin, mà còn phụ thuộc vào cách chúng ta tiếp nhận ý kiến, xử lý những quan điểm khác nhau và tìm ra mục tiêu chung.
+
+Đối với vai trò Tổ trưởng/PIC, khi có vấn đề phát sinh cần bình tĩnh xác nhận thông tin, hiểu được khó khăn của các bên và đánh giá ảnh hưởng trước khi đưa ra hướng xử lý. Khi có bất đồng, cần tập trung vào nội dung và căn cứ thực tế thay vì bảo vệ quan điểm cá nhân.
+
+Trong thời gian tới, tôi sẽ chú trọng hơn đến việc xác nhận thông tin, truyền đạt có hệ thống, chủ động kết nối các bên và theo dõi kết quả sau khi thống nhất phương án. Qua đó, hạn chế sai lệch trong cách hiểu, giảm khó khăn khi triển khai và nâng cao hiệu quả phối hợp giữa phía Nhật và nhân viên hiện trường.

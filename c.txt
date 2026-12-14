@@ -1,0 +1,44 @@
+REPORT - NỘI DUNG ĐÀO TẠO 2
+Chủ đề 4: Xử lý vấn đề - Điều phối
+Video: How to disagree productively and find common ground | Julia Dhar
+
+==================================================
+
+1. NỘI DUNG HIỂU ĐƯỢC VÀ CÁC ĐIỂM ĐÁNG CHÚ Ý TỪ VIDEO
+
+Julia Dhar từng là nhà vô địch tranh biện thế giới. Theo chị, bất đồng không phải là điều xấu. Bất đồng là cơ hội để tìm ra giải pháp tốt hơn, miễn là ta biết cách bất đồng một cách hiệu quả. Chị đưa ra 3 nguyên tắc:
+
+- Bắt đầu từ điểm chung: Trước khi tranh luận, hãy xác định những gì hai bên cùng đồng ý, chẳng hạn mục tiêu chung hay giá trị chung. Khi đứng trên nền tảng chung, cuộc thảo luận sẽ bớt đối đầu và dễ đi đến thống nhất hơn.
+- Tách ý tưởng khỏi con người: Hãy đánh giá ý tưởng dựa trên giá trị của nó, chứ không dựa vào việc ai là người đưa ra. Khi không gắn ý tưởng với cái tôi cá nhân, mọi người sẽ dễ thay đổi quan điểm mà không cảm thấy bị "thua".
+- Sẵn sàng chấp nhận mình có thể sai: Hãy lắng nghe với tâm thế cởi mở và cho phép mình bị thuyết phục. Khiêm tốn về trí tuệ giúp cả hai bên học được từ nhau.
+
+Điểm đáng chú ý nhất: né tránh xung đột không giúp giải quyết vấn đề, chỉ làm vấn đề bị che giấu. Một tập thể mạnh là nơi mọi người dám nói ra ý kiến khác biệt một cách tôn trọng.
+
+2. BÀI HỌC RÚT RA TỪ CASE STUDY
+
+- Vấn đề: Phía Nhật thay đổi yêu cầu đột xuất nhưng thông tin không được truyền đạt đầy đủ xuống hiện trường. Hậu quả là cách hiểu và cách xử lý bị sai lệch, còn nhân viên thì bất mãn vì thay đổi liên tục.
+- Nguyên nhân: Thiếu quy trình xác nhận và truyền đạt thay đổi. Tổ trưởng không làm rõ lý do và mức độ ưu tiên của thay đổi. Kênh phản hồi hai chiều cũng chưa có.
+- Bài học cho vai trò Tổ trưởng:
+  + Khi nhận yêu cầu thay đổi, trước tiên cần xác nhận lại với phía Nhật: thay đổi gì, vì sao thay đổi, áp dụng từ khi nào, và ảnh hưởng đến lịch trình hay chất lượng ra sao.
+  + Khi truyền đạt cho hiện trường, cần giải thích lý do chứ không chỉ ra lệnh. Nên bắt đầu từ điểm chung là "cả hai bên đều muốn sản phẩm đạt chất lượng và giao đúng hạn".
+  + Cần phản ánh trung thực khó khăn của hiện trường lên phía Nhật. Ta đóng vai trò cầu nối hai chiều, không phải chỉ chuyển lời một chiều.
+- Điểm tương đồng với công việc của bản thân: Tôi cũng từng gặp tình huống yêu cầu thay đổi giữa chừng mà chỉ thông báo qua chat ngắn gọn, khiến thành viên hiểu mỗi người một kiểu. (Hãy thay bằng ví dụ thực tế của bạn.)
+
+3. NHỮNG ĐIỂM ĐÃ LÀM TỐT VÀ CẦN CẢI THIỆN TRONG VIỆC CHIA SẺ, ĐIỀU PHỐI KHI CÓ VẤN ĐỀ
+
+- Đã làm tốt:
+  + Khi phát sinh vấn đề, tôi báo cáo nhanh lên cấp trên và phía Nhật.
+  + Tôi chủ động hỏi lại khi yêu cầu chưa rõ ràng.
+- Cần cải thiện:
+  + Đôi khi tôi truyền đạt thay đổi mà chưa giải thích lý do, nên thành viên chưa thật sự hiểu và đồng thuận.
+  + Tôi chưa xác nhận lại xem thành viên đã hiểu đúng hay chưa.
+  + Khi có bất đồng, tôi có xu hướng né tránh hoặc tự quyết thay vì thảo luận cởi mở.
+  + Tôi chưa lưu lại lịch sử thay đổi để mọi người cùng tra cứu.
+
+4. NỘI DUNG MUỐN ÁP DỤNG VÀ THỰC HÀNH TRONG THỜI GIAN TỚI
+
+- Khi có yêu cầu thay đổi, tôi sẽ tổng hợp thành văn bản theo mẫu ngắn gồm 5 mục: nội dung, lý do, phạm vi ảnh hưởng, thời hạn, người phụ trách. Sau đó tôi chia sẻ cho cả team và cho phía Nhật.
+- Sau khi truyền đạt, tôi sẽ yêu cầu thành viên tóm tắt lại để xác nhận rằng họ đã hiểu đúng.
+- Trong các buổi họp, tôi sẽ bắt đầu bằng mục tiêu chung, khuyến khích mọi người nêu ý kiến khác biệt, và đánh giá ý kiến theo nội dung chứ không theo người nói.
+- Tôi sẽ tổng hợp ý kiến và khó khăn từ hiện trường để phản hồi lên phía Nhật. Nếu thay đổi quá thường xuyên, tôi sẽ đề xuất gom các thay đổi lại theo từng đợt.
+- Tôi sẽ luôn giữ tâm thế "mình có thể sai", lắng nghe trước rồi mới đưa ra kết luận.
